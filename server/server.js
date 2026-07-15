@@ -1,9 +1,12 @@
+import connectDB from './config/db.js';
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 
 // Load environment variables
 dotenv.config();
+// Connect to Database
+connectDB();
 
 const app = express();
 
