@@ -1,3 +1,5 @@
+import dns from 'dns';
+dns.setServers(['8.8.8.8', '8.8.4.4']);
 import connectDB from './config/db.js';
 import express from 'express';
 import cors from 'cors';
